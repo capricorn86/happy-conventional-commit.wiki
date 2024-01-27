@@ -31,7 +31,7 @@ Configurations are defined in `package.json`.
   "happyLintChanged": {
     "rules": [
       {
-        "command": "eslint --ignore-path .lintignore --max-warnings 0 --fix",
+        "command": "eslint --max-warnings 0 --fix",
         "regex": "^[a-zA-Z0-9_].*\\.(cjs|mjs|js|jsx|ts|tsx|json)$"
       }
     ]
