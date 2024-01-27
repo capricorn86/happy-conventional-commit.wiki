@@ -1,6 +1,6 @@
 Outputs release notes based on commits and tags (versions) in the repository.
 
-By default it will output release notes based on commits between the two latest tags (versions).
+By default it will output release notes for commits between the two latest tags (versions).
 
 ## Usage
 
