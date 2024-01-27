@@ -20,7 +20,7 @@ happy-lint-changed-files
    node ./node_modules/.bin/happy-lint-changed
    ```
 
-### Configuration
+## Configuration
 
 Configurations are defined in `package.json`.
 
