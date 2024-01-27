@@ -6,7 +6,7 @@ Lint changed files before committing them.
 **Basic Usage**
 
 ```bash
-happy-lint-changed-files
+happy-lint-changed
 ```
 
 **With Husky**
