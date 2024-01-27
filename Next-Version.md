@@ -1,4 +1,4 @@
-Outputs the next version based on tag names and new commits in the repository.
+Outputs the next version based on tag names (versions) and new commits in the repository.
 
 ## Usage
 
