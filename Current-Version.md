@@ -1,4 +1,4 @@
-Outputs the current version based on tag names in the repository.
+Outputs the current version based on tag names (versions) in the repository.
 
 ## Usage
 
