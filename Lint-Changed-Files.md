@@ -32,7 +32,7 @@ Configurations are defined in `package.json`.
     "rules": [
       {
         "command": "eslint --max-warnings 0 --fix",
-        "regex": "^[a-zA-Z0-9_].*\\.(cjs|mjs|js|jsx|ts|tsx|json)$"
+        "regexp": "^[a-zA-Z0-9_].*\\.(cjs|mjs|js|jsx|ts|tsx|json)$"
       }
     ]
   }
