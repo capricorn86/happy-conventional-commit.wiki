@@ -19,5 +19,5 @@ happy-validate-commit-message --commitFile={commitFile}
    ```bash
    #!/bin/sh
    . "$(dirname "$0")/_/husky.sh"
-   node ./node_modules/.bin/happy-validate-commit-message --commitFile=$1
+   ./node_modules/.bin/happy-validate-commit-message --commitFile=$1
    ```
