@@ -17,7 +17,7 @@ happy-lint-changed
    ```bash
    #!/bin/sh
    . "$(dirname "$0")/_/husky.sh"
-   node ./node_modules/.bin/happy-lint-changed
+   ./node_modules/.bin/happy-lint-changed
    ```
 
 ## Configuration
