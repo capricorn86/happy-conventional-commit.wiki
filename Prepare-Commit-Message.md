@@ -19,5 +19,5 @@ happy-prepare-commit-message --commitFile={commitFile} --commitType={commitType}
    ```bash
    #!/bin/sh
    . "$(dirname "$0")/_/husky.sh"
-   node ./node_modules/.bin/happy-prepare-commit-message --commitFile=$1 --commitType=$2
+   ./node_modules/.bin/happy-prepare-commit-message --commitFile=$1 --commitType=$2
    ```
