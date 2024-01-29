@@ -1,6 +1,6 @@
 Sets version on all packages in a workspace.
 
-Dependencies between packages in the workspace will also be updated. Dev and peer dependencies will not be updated.
+Dependencies to packages within the workspace will also be set to the version. Dev and peer dependencies will not be updated.
 
 ## Usage
 
