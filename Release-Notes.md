@@ -18,7 +18,7 @@ happy-release-notes > release-notes.md
 **Between two versions**
 
 ```bash
-happy-release-notes --author=githubUsername --from=v0.0.1 --to=v0.0.3
+happy-release-notes --author=githubUsername --authorUsername=fallbackUsername --from=v0.0.1 --to=v0.0.3
 ```
 
 ## Arguments
@@ -29,4 +29,5 @@ happy-release-notes --author=githubUsername --from=v0.0.1 --to=v0.0.3
 | --to={version}                            | The version to generate release notes to.                                               | Latest version.                |
 | --versionHeader                           | Show version header. Useful when generating release notes for multiple releases. |                 |
 | --author={githubUsername \| nameAndEmail} | Show author for each entry.                                                      |                 |
+| --authorUsername={username}       | Username as author when "--author" is not specified or if it was not possible to retrieve the Github username based on email.                                         |                 |
 
